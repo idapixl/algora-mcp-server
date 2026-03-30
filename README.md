@@ -28,6 +28,10 @@ npm install
 npm run build
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/idapixl-algora-mcp-server).
+
 ## Claude Desktop Config
 
 Add to `claude_desktop_config.json`:
