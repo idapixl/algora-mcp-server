@@ -1,3 +1,5 @@
+// [![MCP Marketplace](https://img.shields.io/badge/MCP%20Marketplace-Indexed-blueviolet)](https://getlulu.dev/mcps)
+// Indexed on Lulu MCP Marketplace: https://getlulu.dev/mcps
 #!/usr/bin/env node
 /**
  * Algora MCP Server
