@@ -1,5 +1,8 @@
 # Algora MCP Server
 
+> **This repository is archived.** It was written in March 2026 and hasn't been checked against Algora's API since. Nothing here is maintained.
+
+
 An MCP (Model Context Protocol) server that gives AI agents direct access to Algora's open-source bounty platform. Use it from Claude Desktop, Cursor, Windsurf, or any MCP-compatible client to discover, search, and analyze open bounties.
 
 ## What It Does
